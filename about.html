@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story — Tandoor Tales</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .story-hero { padding: 56px 0 20px; max-width: 640px; }
+  .story-hero h1 { font-size: clamp(30px, 4.4vw, 46px); margin: 14px 0; line-height: 1.1; color: var(--ink); }
+  .story-hero p { color: var(--smoke-dark); font-size: 16.5px; }
+
+  .story-photo { border-radius: var(--radius); overflow: hidden; margin: 40px 0 10px; }
+  .story-photo .food-art { aspect-ratio: 21/8; border-radius: 0; }
+
+  .timeline { display: flex; flex-direction: column; gap: 0; max-width: 720px; }
+  .tl-item { display: grid; grid-template-columns: 90px 1fr; gap: 24px; padding: 28px 0; border-top: 2px dotted var(--line-dark); }
+  .tl-item:last-child { border-bottom: 2px dotted var(--line-dark); }
+  .tl-year { font-family: var(--font-mono); color: var(--ember); font-size: 15px; font-weight: 700; padding-top: 2px; }
+  .tl-item h3 { font-size: 19px; margin-bottom: 6px; color: var(--ink); }
+  .tl-item p { color: var(--smoke-dark); font-size: 14.5px; }
+
+  .values-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .value-card { padding: 26px; }
+  .value-card .mark { width: 44px; height: 44px; border-radius: 12px; background: var(--bone-dim); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 20px; color: var(--ember); margin-bottom: 14px; }
+  .value-card h3 { font-size: 17px; margin-bottom: 8px; color: var(--ink); }
+  .value-card p { color: var(--smoke-dark); font-size: 14px; }
+
+  .kitchen-banner { margin: 0 0 60px; }
+
+  .quote-band { background: var(--char); border-radius: 24px; padding: 60px 20px; text-align: center; }
+  .quote-band p { font-family: var(--font-display); font-size: clamp(22px, 3.2vw, 32px); line-height: 1.4; color: var(--bone); max-width: 760px; margin: 0 auto; font-weight: 600; }
+  .quote-band span { display: block; margin-top: 20px; font-family: var(--font-mono); font-size: 13px; color: var(--brass); }
+
+  @media (max-width: 760px) { .values-grid { grid-template-columns: 1fr; } .tl-item { grid-template-columns: 60px 1fr; } }
+</style>
+</head>
+<body>
+
+<div class="promo-bar">Launch week &middot; flat 16% off every order &middot; free delivery above &#8377;299</div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand"><img src="images/logo.jpeg" alt="Tandoor Tales" class="brand-logo"> Tandoor Tales</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="order.html">Shop</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="about.html" class="active">Our Story</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="order.html" class="nav-cta">Order Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Our story</span>
+      <div class="story-hero">
+        <h1>A tandoor, a handwritten menu, and a promise to keep the total honest.</h1>
+        <p>Tandoor Tales started as a single coal grill on a Chennai side street. What kept people coming back wasn't just the smoke &mdash; it was knowing exactly what they'd pay before the plate arrived.</p>
+      </div>
+      <div class="story-photo card"><div class="food-art" data-food-art="grill"></div></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-year">2016</span>
+          <div>
+            <h3>One grill, five items</h3>
+            <p>We opened with exactly the five dishes still on the menu today &mdash; burgers, pizza, sandwiches, fries, and fresh juice &mdash; because we believed in doing a short menu properly.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2019</span>
+          <div>
+            <h3>The kitchen ticket habit</h3>
+            <p>Our cooks started writing every order as a chit &mdash; item, quantity, total &mdash; pinned above the grill. Customers loved seeing the same ticket, so we kept the format.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-year">2026</span>
+          <div>
+            <h3>The shop goes online</h3>
+            <p>This site brings that same honesty online: add to cart, watch the total build live, and get a clear order summary the moment you check out.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What we won't compromise on</span>
+        <h2>Three rules from the first day.</h2>
+      </div>
+      <div class="values-grid">
+        <div class="card value-card">
+          <div class="mark">&#9670;</div>
+          <h3>Real fire, every time</h3>
+          <p>No shortcuts to the grill. If it's on the menu, it's been over coal.</p>
+        </div>
+        <div class="card value-card">
+          <div class="mark">&#8377;</div>
+          <h3>No hidden math</h3>
+          <p>What's in your cart is what you pay &mdash; the total is visible before you ever check out.</p>
+        </div>
+        <div class="card value-card">
+          <div class="mark">&#9825;</div>
+          <h3>Favourites that stick</h3>
+          <p>Save the dishes you reorder every time &mdash; one tap and they're ready for next visit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Meet the kitchen</span>
+        <h2>The three hands behind every ticket.</h2>
+      </div>
+      <div class="chef-grid">
+        <div class="card chef-card">
+          <div class="chef-avatar">AM</div>
+          <h3>Chef Arvind Menon</h3>
+          <span class="chef-role">Head Grillmaster</span>
+          <p class="bio">Twelve years over live coal, three of them right here. If it touches the tandoor, Arvind tastes it before it leaves the kitchen.</p>
+        </div>
+        <div class="card chef-card">
+          <div class="chef-avatar">MI</div>
+          <h3>Chef Meera Iyer</h3>
+          <span class="chef-role">Sides &amp; Bakes</span>
+          <p class="bio">Runs the fries, the toast, the bun proof. The reason the sandwich stays crisp on the outside and soft in the middle.</p>
+        </div>
+        <div class="card chef-card">
+          <div class="chef-avatar">SN</div>
+          <h3>Chef Suresh Nair</h3>
+          <span class="chef-role">Sauces &amp; Marinades</span>
+          <p class="bio">Every chilli mayo and pickle on the menu starts with a ratio he still keeps handwritten, not typed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="card promo-banner kitchen-banner">
+        <div class="food-art" data-food-art="interior" data-food-alt="Tandoor Tales dining space"></div>
+        <div class="promo-banner-content">
+          <span class="chip" style="background:rgba(255,255,255,0.16);color:#fff;">Visit the grill</span>
+          <h3>Same coal, same corner, same handwritten chit &mdash; now with a place to sit.</h3>
+          <p>Drop into Besant Nagar and watch the tandoor work, or let the ticket come to you.</p>
+          <a href="contact.html" class="btn btn-primary">Find Us &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="quote-band">
+        <p>"We didn't want a checkout that felt like a bank statement. We wanted one that felt like the chit pinned above our own grill."</p>
+        <span>&mdash; FOUNDER, TANDOOR TALES</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Tandoor Tales</div>
+        <p>Street-fire flavors, plated with intent. Order online, we fire it fresh.</p>
+        <div class="social-row">
+          <a href="tel:+914412345678" class="social-btn" aria-label="Call us"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 5a2 2 0 012-2h2l2 5-2 1a12 12 0 006 6l1-2 5 2v2a2 2 0 01-2 2A16 16 0 014 5z" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/914412345678" target="_blank" rel="noopener" class="social-btn" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.1-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1.1 2.6c.1.2 1.8 2.8 4.4 3.8.6.3 1.1.4 1.5.6.6.2 1.2.1 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg></a>
+          <a href="https://instagram.com/tandoortales.chennai" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="order.html">Shop</a>
+        <a href="menu.html">Menu</a>
+        <a href="offers.html">Offers</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">Our Story</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Kitchen Hours</h4>
+        <p>Mon&ndash;Sun &middot; 11:00 AM to 11:00 PM</p>
+        <p>Deliveries citywide, hot &amp; fast.</p>
+        <a href="tel:+914412345678">+91 44 1234 5678</a>
+        <a href="https://instagram.com/tandoortales.chennai" target="_blank" rel="noopener">@tandoortales.chennai</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Tandoor Tales</span>
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/food-art.js"></script>
+</body>
+</html>

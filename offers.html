@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Offers — Tandoor Tales</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .offers-hero { padding: 56px 0 10px; max-width: 620px; }
+  .offers-hero h1 { font-size: clamp(30px, 4.2vw, 46px); margin: 12px 0 10px; color: var(--ink); }
+  .offers-hero p { color: var(--smoke-dark); font-size: 16px; }
+
+  /* big poster ad */
+  .ad-hero { position: relative; border-radius: 26px; overflow: hidden; min-height: 380px; display: flex; align-items: center; }
+  .ad-hero .food-art { position: absolute; inset: 0; border-radius: 0; aspect-ratio: auto; }
+  .ad-hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(23,17,13,0.92) 0%, rgba(23,17,13,0.55) 55%, rgba(23,17,13,0.15) 100%); z-index: 1; }
+  .ad-hero-content { position: relative; z-index: 2; padding: 50px 54px; max-width: 520px; color: var(--bone); }
+  .ad-hero-content .chip { margin-bottom: 16px; background: var(--ember-bright); color: #fff; }
+  .ad-hero-content h2 { font-size: clamp(28px, 4vw, 42px); line-height: 1.08; margin-bottom: 14px; }
+  .ad-hero-content p { color: rgba(251,242,228,0.78); font-size: 15px; margin-bottom: 26px; }
+
+  .promo-ticket { display: inline-flex; align-items: center; gap: 14px; background: rgba(251,242,228,0.1); border: 1.5px dashed rgba(251,242,228,0.5); border-radius: 12px; padding: 12px 18px; margin-bottom: 22px; }
+  .promo-ticket .code { font-family: var(--font-mono); font-weight: 800; font-size: 18px; letter-spacing: 0.08em; color: var(--brass-soft); }
+  .promo-ticket button { background: var(--brass); color: var(--char); border: none; padding: 8px 14px; border-radius: 100px; font-family: var(--font-mono); font-weight: 700; font-size: 11.5px; text-transform: uppercase; }
+  .promo-ticket button:hover { background: var(--brass-soft); }
+
+  /* offer poster grid */
+  .poster-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 26px; }
+  .poster { position: relative; border-radius: 20px; overflow: hidden; min-height: 300px; display: flex; align-items: flex-end; }
+  .poster .food-art { position: absolute; inset: 0; border-radius: 0; aspect-ratio: auto; }
+  .poster::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(23,17,13,0.92), rgba(23,17,13,0.15) 60%); z-index: 1; }
+  .poster-content { position: relative; z-index: 2; padding: 26px; color: var(--bone); }
+  .poster-content .chip { margin-bottom: 10px; }
+  .poster-content h3 { font-size: 20px; margin-bottom: 6px; }
+  .poster-content p { font-size: 13px; color: rgba(251,242,228,0.75); }
+  .poster-content .p-code { font-family: var(--font-mono); font-size: 12.5px; color: var(--brass-soft); margin-top: 10px; font-weight: 700; letter-spacing: 0.04em; }
+
+  /* terms ticket */
+  .terms-card { padding: 30px; margin-top: 10px; }
+  .terms-card h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.05em; font-family: var(--font-mono); color: var(--smoke-dark); margin-bottom: 16px; }
+  .terms-card ul { display: flex; flex-direction: column; gap: 10px; }
+  .terms-card li { font-size: 14px; color: var(--ink); padding-left: 20px; position: relative; }
+  .terms-card li::before { content: '\25C6'; position: absolute; left: 0; color: var(--ember); font-size: 9px; top: 6px; }
+
+  @media (max-width: 960px) { .poster-grid { grid-template-columns: 1fr 1fr; } .ad-hero-content { padding: 36px; } }
+  @media (max-width: 620px) { .poster-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<div class="promo-bar">Launch week &middot; flat 16% off every order &middot; free delivery above &#8377;299</div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand"><img src="images/logo.jpeg" alt="Tandoor Tales" class="brand-logo"> Tandoor Tales</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="order.html">Shop</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="offers.html" class="active">Offers</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="order.html" class="nav-cta">Order Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">Offers &amp; promotions</span>
+      <div class="offers-hero">
+        <h1>Launch week deals, straight from the kitchen.</h1>
+        <p>No fine print gymnastics &mdash; every offer here applies automatically or with a one-tap code at checkout.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+      <div class="card ad-hero">
+        <div class="food-art" data-food-art="grill"></div>
+        <div class="ad-hero-content">
+          <span class="chip">Launch week &middot; ends soon</span>
+          <h2>Flat 16% off every order, no minimum.</h2>
+          <p>Applied automatically at checkout for the entire launch week. Stack it with free delivery above &#8377;299.</p>
+          <div class="promo-ticket">
+            <span class="code" id="codeMain">TALES16</span>
+            <button type="button" data-copy="TALES16">Copy Code</button>
+          </div>
+          <div><a href="order.html" class="btn btn-primary">Order &amp; Save &rarr;</a></div>
+        </div>
+      </div>
+
+      <div class="poster-grid">
+        <div class="poster">
+          <div class="food-art" data-food-art="fries"></div>
+          <div class="poster-content">
+            <span class="chip chip-brass" style="background:rgba(255,255,255,0.16);color:#fff;">Combo</span>
+            <h3>Burger + Fries + Juice</h3>
+            <p>The full stack for one flat price &mdash; save &#8377;40 versus ordering separately.</p>
+            <div class="p-code">CODE: STACK40</div>
+          </div>
+        </div>
+        <div class="poster">
+          <div class="food-art" data-food-art="pizza"></div>
+          <div class="poster-content">
+            <span class="chip chip-brass" style="background:rgba(255,255,255,0.16);color:#fff;">Weekday special</span>
+            <h3>20% off Tandoor Pizza</h3>
+            <p>Monday to Thursday, on every whole pizza. No code needed.</p>
+            <div class="p-code">AUTO-APPLIED</div>
+          </div>
+        </div>
+        <div class="poster">
+          <div class="food-art" data-food-art="interior"></div>
+          <div class="poster-content">
+            <span class="chip chip-brass" style="background:rgba(255,255,255,0.16);color:#fff;">Loyalty</span>
+            <h3>Favourite 3 dishes, get &#8377;50 off</h3>
+            <p>Save three dishes to your favourites and unlock a one-time reward on your next order.</p>
+            <div class="p-code">CODE: FAVFIFTY</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card terms-card">
+        <h3>Good to know</h3>
+        <ul>
+          <li>Flat 16% launch-week discount applies automatically at checkout &mdash; no code needed.</li>
+          <li>Combo and loyalty codes can be entered manually when checkout code entry goes live.</li>
+          <li>Free delivery applies automatically once your cart crosses &#8377;299.</li>
+          <li>Offers can't be combined beyond what's listed above and may change without notice during launch week.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Tandoor Tales</div>
+        <p>Street-fire flavors, plated with intent. Order online, we fire it fresh.</p>
+        <div class="social-row">
+          <a href="tel:+914412345678" class="social-btn" aria-label="Call us"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 5a2 2 0 012-2h2l2 5-2 1a12 12 0 006 6l1-2 5 2v2a2 2 0 01-2 2A16 16 0 014 5z" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/914412345678" target="_blank" rel="noopener" class="social-btn" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.1-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1.1 2.6c.1.2 1.8 2.8 4.4 3.8.6.3 1.1.4 1.5.6.6.2 1.2.1 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg></a>
+          <a href="https://instagram.com/tandoortales.chennai" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="order.html">Shop</a>
+        <a href="menu.html">Menu</a>
+        <a href="offers.html">Offers</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">Our Story</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Kitchen Hours</h4>
+        <p>Mon&ndash;Sun &middot; 11:00 AM to 11:00 PM</p>
+        <p>Deliveries citywide, hot &amp; fast.</p>
+        <a href="tel:+914412345678">+91 44 1234 5678</a>
+        <a href="https://instagram.com/tandoortales.chennai" target="_blank" rel="noopener">@tandoortales.chennai</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Tandoor Tales</span>
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/food-art.js"></script>
+<script>
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const code = btn.dataset.copy;
+      try {
+        await navigator.clipboard.writeText(code);
+        const original = btn.textContent;
+        btn.textContent = 'Copied!';
+        setTimeout(() => { btn.textContent = original; }, 1600);
+      } catch (err) {
+        alert(`Your code: ${code}`);
+      }
+    });
+  });
+</script>
+</body>
+</html>

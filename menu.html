@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu — Tandoor Tales</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .menu-hero { padding: 56px 0 10px; max-width: 640px; }
+  .menu-hero h1 { font-size: clamp(30px, 4.2vw, 46px); margin: 12px 0 10px; color: var(--ink); }
+  .menu-hero p { color: var(--smoke-dark); font-size: 16px; }
+
+  .menu-cat { margin-bottom: 60px; }
+  .menu-cat-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 28px; }
+  .menu-cat-head h2 { font-size: 24px; color: var(--ink); }
+  .menu-cat-head .count { font-family: var(--font-mono); font-size: 12px; color: var(--smoke-dark); text-transform: uppercase; letter-spacing: 0.05em; }
+  .menu-cat-head::after { content: ''; flex: 1; border-top: 2px dotted var(--line-dark); }
+
+  .menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .menu-item { display: grid; grid-template-columns: 170px 1fr; overflow: hidden; }
+  .menu-item .food-art { border-radius: 0; aspect-ratio: auto; height: 100%; }
+  .mi-body { padding: 20px; display: flex; flex-direction: column; gap: 8px; }
+  .mi-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .mi-top h3 { font-size: 17px; color: var(--ink); }
+  .mi-body p { color: var(--smoke-dark); font-size: 13.5px; flex: 1; }
+  .mi-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+  .mi-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .mi-add { font-family: var(--font-mono); font-size: 12px; font-weight: 700; color: var(--ember); text-transform: uppercase; letter-spacing: 0.03em; }
+  .mi-add:hover { text-decoration: underline; }
+
+  @media (max-width: 900px) { .menu-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .menu-item { grid-template-columns: 1fr; } .menu-item .food-art { aspect-ratio: 4/2.4; } }
+</style>
+</head>
+<body>
+
+<div class="promo-bar">Launch week &middot; flat 16% off every order &middot; free delivery above &#8377;299</div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand"><img src="images/logo.jpeg" alt="Tandoor Tales" class="brand-logo"> Tandoor Tales</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="order.html">Shop</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="order.html" class="nav-cta">Order Now</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">The full menu</span>
+      <div class="menu-hero">
+        <h1>Everything we grill, in one place.</h1>
+        <p>Five dishes, kept short on purpose so every one of them gets done properly. Tap any dish to add it from the shop.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="wrap">
+
+      <div class="menu-cat">
+        <div class="menu-cat-head"><h2>Mains</h2><span class="count">4 dishes</span></div>
+        <div class="menu-grid">
+          <div class="card menu-item">
+            <div class="food-art" data-food-art="burger"></div>
+            <div class="mi-body">
+              <div class="mi-top"><h3>Fire-Grilled Burger</h3><span class="price-tag">&#8377;120</span></div>
+              <p>Char-grilled patty, smoked chilli mayo, toasted bun, pickled onion.</p>
+              <div class="mi-foot">
+                <div class="mi-tags"><span class="chip chip-ember">Bestseller</span></div>
+                <a href="order.html" class="mi-add">Add to cart &rarr;</a>
+              </div>
+            </div>
+          </div>
+          <div class="card menu-item">
+            <div class="food-art" data-food-art="pizza"></div>
+            <div class="mi-body">
+              <div class="mi-top"><h3>Tandoor Pizza</h3><span class="price-tag">&#8377;250</span></div>
+              <p>Wood-fire base, molten cheese, roasted peppers, oregano.</p>
+              <div class="mi-foot">
+                <div class="mi-tags"><span class="chip chip-brass">Shareable</span></div>
+                <a href="order.html" class="mi-add">Add to cart &rarr;</a>
+              </div>
+            </div>
+          </div>
+          <div class="card menu-item">
+            <div class="food-art" data-food-art="sandwich"></div>
+            <div class="mi-body">
+              <div class="mi-top"><h3>Grilled Sandwich</h3><span class="price-tag">&#8377;90</span></div>
+              <p>Triple-layer veg stack, toasted and pressed, house chutney.</p>
+              <div class="mi-foot">
+                <div class="mi-tags"><span class="chip chip-success">Light bite</span></div>
+                <a href="order.html" class="mi-add">Add to cart &rarr;</a>
+              </div>
+            </div>
+          </div>
+          
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card promo-banner" style="margin-bottom:60px;">
+        <div class="food-art" data-food-art="grill" data-food-alt="Skewers over live coal"></div>
+        <div class="promo-banner-content">
+          <span class="chip" style="background:rgba(255,255,255,0.16);color:#fff;">Launch week</span>
+          <h3>Flat 16% off, automatically, on everything above.</h3>
+          <p>No code, no minimum spend on the discount itself &mdash; just add to cart and check out.</p>
+          <a href="offers.html" class="btn btn-primary">See All Offers &rarr;</a>
+        </div>
+      </div>
+
+      <div class="menu-cat">
+        <div class="menu-cat-head"><h2>Sides &amp; Drinks</h2><span class="count">3 items</span></div>
+        <div class="menu-grid">
+          <div class="card menu-item">
+            <div class="food-art" data-food-art="fries"></div>
+            <div class="mi-body">
+              <div class="mi-top"><h3>Peri-Peri Fries</h3><span class="price-tag">&#8377;80</span></div>
+              <p>Skin-on fries tossed in smoked peri-peri spice, fresh off the fryer.</p>
+              <div class="mi-foot">
+                <div class="mi-tags"><span class="chip chip-ember">Spicy</span></div>
+                <a href="order.html" class="mi-add">Add to cart &rarr;</a>
+              </div>
+            </div>
+          </div>
+          <div class="card menu-item">
+            <div class="food-art" data-food-art="juice"></div>
+            <div class="mi-body">
+              <div class="mi-top"><h3>Fresh Fruit Juice</h3><span class="price-tag">&#8377;60</span></div>
+              <p>Seasonal fruit, pressed to order, no added sugar.</p>
+              <div class="mi-foot">
+                <div class="mi-tags"><span class="chip chip-success">No added sugar</span></div>
+                <a href="order.html" class="mi-add">Add to cart &rarr;</a>
+              </div>
+            </div>
+          </div>
+        
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+            </div>
+          </div>
+          
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Tandoor Tales</div>
+        <p>Street-fire flavors, plated with intent. Order online, we fire it fresh.</p>
+        <div class="social-row">
+          <a href="tel:+914412345678" class="social-btn" aria-label="Call us"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 5a2 2 0 012-2h2l2 5-2 1a12 12 0 006 6l1-2 5 2v2a2 2 0 01-2 2A16 16 0 014 5z" fill="currentColor"/></svg></a>
+          <a href="https://wa.me/914412345678" target="_blank" rel="noopener" class="social-btn" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5.1-1.3A10 10 0 1012 2zm0 18a8 8 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.9-.9 2.1s.9 2.4 1.1 2.6c.1.2 1.8 2.8 4.4 3.8.6.3 1.1.4 1.5.6.6.2 1.2.1 1.6.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg></a>
+          <a href="https://instagram.com/tandoortales.chennai" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="order.html">Shop</a>
+        <a href="menu.html">Menu</a>
+        <a href="offers.html">Offers</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">Our Story</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Kitchen Hours</h4>
+        <p>Mon&ndash;Sun &middot; 11:00 AM to 11:00 PM</p>
+        <p>Deliveries citywide, hot &amp; fast.</p>
+        <a href="tel:+914412345678">+91 44 1234 5678</a>
+        <a href="https://instagram.com/tandoortales.chennai" target="_blank" rel="noopener">@tandoortales.chennai</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Tandoor Tales</span>
+      <span>Built with HTML, CSS &amp; JavaScript</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script src="js/food-art.js"></script>
+</body>
+</html>
